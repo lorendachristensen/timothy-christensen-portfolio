@@ -14,12 +14,31 @@
     "photoFields": "Per-clip image fields to capture: imageUrl (feature/lead photo — local or archived copy), imageCredit (the staff photographer, usually NOT Timothy), imageCaption (original caption text).",
     "photoCitationFormat": "Photo by {photographer} / The O'Colly.",
     "rightsNote": "Feature photos are shot by O'Colly staff photographers, not Timothy, and are copyright the photographer / O'Colly. On the live site, only display a feature photo WITH a visible credit line, and prefer small thumbnails that link to the original over large reproductions. Full-res photos stay in the private local archive only.",
-    "totalArticles": 81,
+    "totalArticles": 82,
     "source": "Rebuilt from O'Colly RSS feed (archive/ocolly-feed.rss) — f=rss on the search URL. Feed gives title, link, date, byline, summary, and feature-image URL for every clip, with no 429 (RSS is not behind the bot-block that walls off article pages). This is now the authoritative catalog.",
     "remaining": "Full article BODY text and specific photographer credit are NOT in RSS — get those from the ~20 Wayback snapshots (readable via curl) and/or an ArchiveWeb.page capture. Feature images downloadable from the townnews CDN (see localImage once fetched).",
-    "lastSync": "2026-11-29T00:58:57.402Z"
+    "lastSync": "2026-11-29T12:50:24.315Z"
   },
   "clips": [
+    {
+      "id": "2026-11-29-eric-morris-late-game-decisions-shape-cowboys-double-overtime-win-over-kansas",
+      "headline": "Eric Morris' late-game decisions shape Cowboys' double-overtime win over Kansas",
+      "date": "2026-11-29",
+      "section": "football",
+      "type": "article",
+      "author": "Timothy Christensen",
+      "url": "https://www.ocolly.com/sports/football/eric-morris-late-game-decisions-shape-cowboys-double-overtime-win-over-kansas/article_afd5d7f9-6b65-4ffc-8db2-48c8c071e825.html",
+      "excerpt": "Oklahoma State head coach Eric Morris completed his first regular season in Stillwater Saturday night after defeating Kansas 49-47 in double overtime.",
+      "imageUrlRemote": "https://bloximages.newyork1.vip.townnews.com/ocolly.com/content/tncms/assets/v3/editorial/2/49/249a27bb-e75d-4b4f-9b74-0899815465f2/6b0b81b7a115c.image.jpg?resize=300%2C200",
+      "localImage": "images/2026-11-29-eric-morris-late-game-decisions-shape-cowboys-double-overtime-win-over-kansas.jpg",
+      "photoCredit": "Catherine Dzanski",
+      "fulltext": "fulltext/2026-11-29-eric-morris-late-game-decisions-shape-cowboys-double-overtime-win-over-kansas.html",
+      "wordCount": 507,
+      "live": true,
+      "lastChecked": "",
+      "waybackUrl": "",
+      "status": "indexed"
+    },
     {
       "id": "2026-11-22-headset-check-osu-survives-arizona-state-s-fourth-down-perfection",
       "headline": "Headset Check: OSU survives Arizona State’s fourth-down perfection",

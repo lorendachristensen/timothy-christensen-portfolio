@@ -14,12 +14,31 @@
     "photoFields": "Per-clip image fields to capture: imageUrl (feature/lead photo — local or archived copy), imageCredit (the staff photographer, usually NOT Timothy), imageCaption (original caption text).",
     "photoCitationFormat": "Photo by {photographer} / The O'Colly.",
     "rightsNote": "Feature photos are shot by O'Colly staff photographers, not Timothy, and are copyright the photographer / O'Colly. On the live site, only display a feature photo WITH a visible credit line, and prefer small thumbnails that link to the original over large reproductions. Full-res photos stay in the private local archive only.",
-    "totalArticles": 82,
+    "totalArticles": 83,
     "source": "Rebuilt from O'Colly RSS feed (archive/ocolly-feed.rss) — f=rss on the search URL. Feed gives title, link, date, byline, summary, and feature-image URL for every clip, with no 429 (RSS is not behind the bot-block that walls off article pages). This is now the authoritative catalog.",
     "remaining": "Full article BODY text and specific photographer credit are NOT in RSS — get those from the ~20 Wayback snapshots (readable via curl) and/or an ArchiveWeb.page capture. Feature images downloadable from the townnews CDN (see localImage once fetched).",
-    "lastSync": "2026-12-05T16:43:33.589Z"
+    "lastSync": "2026-12-06T01:23:00.098Z"
   },
   "clips": [
+    {
+      "id": "2026-11-30-three-takeaways-kashie-natt-jacob-walker-lead-cowboys-past-tennessee-state",
+      "headline": "Three takeaways: Kashie Natt, Jacob Walker lead Cowboys past Tennessee State",
+      "date": "2026-11-30",
+      "section": "mens_basketball",
+      "type": "article",
+      "author": "Timothy Christensen",
+      "url": "https://www.ocolly.com/sports/mens_basketball/three-takeaways-kashie-natt-jacob-walker-lead-cowboys-past-tennessee-state/article_acfbeaeb-5161-4cf0-8154-f9cd99a3d5bf.html",
+      "excerpt": "It wasn't perfect, but Oklahoma State got the job done in an 85-71 win over Tennessee State. The win helped the Cowboys improve to 6-2 on the season.",
+      "imageUrlRemote": "https://bloximages.newyork1.vip.townnews.com/ocolly.com/content/tncms/assets/v3/editorial/6/64/664e2c92-93f9-4efd-9138-eca55c14f441/6b0c92cfa1c8c.image.jpg?resize=300%2C200",
+      "localImage": "images/2026-11-30-three-takeaways-kashie-natt-jacob-walker-lead-cowboys-past-tennessee-state.jpg",
+      "photoCredit": "Ben Schatzel",
+      "fulltext": "fulltext/2026-11-30-three-takeaways-kashie-natt-jacob-walker-lead-cowboys-past-tennessee-state.html",
+      "wordCount": 481,
+      "live": true,
+      "lastChecked": "",
+      "waybackUrl": "",
+      "status": "indexed"
+    },
     {
       "id": "2026-11-29-eric-morris-late-game-decisions-shape-cowboys-double-overtime-win-over-kansas",
       "headline": "Eric Morris' late-game decisions shape Cowboys' double-overtime win over Kansas",
